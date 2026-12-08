@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0771-jewels-and-stones) |
+| [0784-letter-case-permutation](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0784-letter-case-permutation) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0342-power-of-four) |
 | [0645-set-mismatch](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0645-set-mismatch) |
+| [0784-letter-case-permutation](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0784-letter-case-permutation) |
 ## Sliding Window
 |  |
 | ------- |
@@ -432,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0051-n-queens) |
+| [0784-letter-case-permutation](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0784-letter-case-permutation) |
 ## Algorithm X
 |  |
 | ------- |
