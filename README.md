@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0053-maximum-subarray) |
@@ -429,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/ms-sandeep/DSA_LeetCode/tree/master/0051-n-queens) |
 ## Algorithm X
 |  |
