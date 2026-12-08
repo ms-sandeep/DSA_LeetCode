@@ -6,7 +6,6 @@ class Solution:
             if len(arr)==start:
                 if arr not in result:
                     result.append(arr.copy())
-
                     return
             
             for i in range(start,len(arr)):
